@@ -1,7 +1,46 @@
 # Olá! Eu sou Pedro Henrique Severo Xavier 👋
+---
+🎓 Sou estudante de **Licenciatura em Computação** na **Universidade de Pernambuco (UPE)** e estou me preparando para atuar como **Desenvolvedor Java Full Stack**.
+---
+## 🛠 Tecnologias
 
-🎓 Estudante de Licenciatura em Computação na Universidade de Pernambuco (UPE).
+### Linguagens
 
-💻 Desenvolvedor Java em formação, com foco em desenvolvimento Backend e Full Stack.
+- Java
+- Python
+- HTML
+- CSS
 
-🚀 Atualmente estudando Java, Spring Boot, SQL, Git, GitHub e desenvolvimento de APIs, construindo projetos para fortalecer meu portfólio e conquistar minha primeira oportunidade como desenvolvedor.
+### Banco de Dados
+
+- PostgreSQL
+- MySQL
+
+### Ferramentas
+
+- Git
+- GitHub
+- Maven
+- Figma
+- Notion
+- Jira
+- Trello
+---
+## 📚 Atualmente estudando
+
+- Programação Orientada a Objetos com Java
+- Desenvolvimento Backend
+- Spring Boot
+- Banco de Dados SQL
+- Git e GitHub
+---
+## 📂 Projetos em destaque
+
+- Sistema de Reserva de Veículos
+- Projeto Agenda em Java
+- Algoritmos e Estruturas de Dados
+---
+## 📫 Contato
+
+- LinkedIn: www.linkedin.com/in/pedrohenriquesevero
+- Email: pedrohenriquesevero11@gmail.com
